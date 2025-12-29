@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Env vars / secrets
+.env
+
+# Chroma / vector db (rebuildable)
+chroma_db/
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Logs
+*.log
